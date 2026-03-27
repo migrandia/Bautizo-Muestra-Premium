@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Bautizo | Sofía Valentina</title>
+    <meta name="description" content="Invitación al bautizo de Sofía Valentina. Te esperamos.">
+    
+    <meta property="og:image" content="https://www.dropbox.com/scl/fi/9avggx6ox57b9tkq9enxc/bautizo1.png?rlkey=xe50yu0f36p6uixsddj7mqs25&raw=1">
+    <meta property="og:title" content="Invitación Bautizo - Sofía Valentina">
+    <meta property="og:description" content="Acompáñanos este 24 de Octubre.">
+    <meta property="og:type" content="website">
+
+    <script>
+        /* ============================================================
+           BLOQUE DE CONFIGURACIÓN - EDITA TODO AQUÍ ABAJO
+           ============================================================ */
+        
+        const CONFIG = {
+            // 1. TEXTOS PRINCIPALES
+            nombre_bebe: "Sofía Valentina",
+            frase_intro: "En tus manos, Señor, pongo mi vida y mi camino.",
+            texto_bienvenida: "Nos encantaría que nos acompañaran a celebrar el bautizo de nuestra hija. Su presencia hará este día aún más especial.",
+            
+            // 2. FECHA Y HORA (Para texto)
+            fecha_evento: "Sábado, 24 de Octubre de 2026",
+            hora_evento: "12:00 PM",
+
+            // 3. FAMILIA
+            papas: "Roberto & Lucía",
+            padrinos: "Carlos & Elena",
+
+            // 4. LOGÍSTICA
+            iglesia_nombre: "Parroquia de San Juan Bautista",
+            iglesia_direccion: "Av. Universidad 123, Centro.",
+            
+            salon_nombre: "Quinta Las Palmas",
+            salon_direccion: "Calle Jardines 456, Col. Amor.",
+            
+            // 5. ENLACES (URLs)
+            mapa_iglesia: "https://www.google.com/maps/place/Cd.+de+M%C3%A9xico/@19.3202008,-99.4822761,10z/data=!3m1!4b1!4m6!3m5!1s0x85ce0036b1352927:0xdefd9e4ee8d18a5b!8m2!3d19.2464696!4d-99.1013498!16s%2Fg%2F1220wgqb?entry=ttu&g_ep=EgoyMDI2MDMyMy4xIKXMDSoASAFQAw%3D%3D",
+            mapa_salon: "https://www.google.com/maps/place/Cd.+de+M%C3%A9xico/@19.3202008,-99.4822761,10z/data=!3m1!4b1!4m6!3m5!1s0x85ce0036b1352927:0xdefd9e4ee8d18a5b!8m2!3d19.2464696!4d-99.1013498!16s%2Fg%2F1220wgqb?entry=ttu&g_ep=EgoyMDI2MDMyMy4xIKXMDSoASAFQAw%3D%3D",
+            whatsapp_confirmar: "https://wa.me/521234567890?text=Confirmo%20asistencia%20al%20bautizo%20de%20Sofía",
+            link_musica: "https://www.dropbox.com/scl/fi/80hypdxkg24wx6x7oael2/En-Tus-Manos-Se-or.mp3?rlkey=j4di62c9sgj4txgwbpikcngp3&raw=1",
+
+            // 6. FOTOS (URLs de Dropbox con raw=1)
+            foto_1_portada: "https://www.dropbox.com/scl/fi/9avggx6ox57b9tkq9enxc/bautizo1.png?rlkey=xe50yu0f36p6uixsddj7mqs25&raw=1",
+            foto_2_familia: "https://www.dropbox.com/scl/fi/amq1vsm698rsf1daimlr6/bautizo2.png?rlkey=z2d7is02ys38pl6rd85cbmorz&raw=1",
+            foto_3_iglesia: "https://www.dropbox.com/scl/fi/tlg7mvb8lfoe4tmvuhooo/bautizo31.jpg?rlkey=2b1tqc59dp9law24w9wpfav6n&raw=1",
+            foto_4_final: "https://www.dropbox.com/scl/fi/7d6z0ji1ip3el5ijciae4/bautizo4.png?rlkey=5e3uypk20ipb9kge7l0kfv727&raw=1",
+
+            // 7. COLORES (Estilo Minimalist Light)
+            color_oro: "#d4b483",    // Toques elegantes
+            color_fondo: "#ffffff",  // Blanco Puro
+            color_texto: "#333333"   // Gris Oscuro Legible
+        };
+    </script>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,400&family=Montserrat:wght@200;400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root { --oro: #d4b483; --fondo: #ffffff; --texto: #333333; }
+        
+        body, html { margin: 0; padding: 0; background-color: #f4f4f4; color: var(--texto); font-family: 'Montserrat', sans-serif; overflow-x: hidden; text-align: center; scroll-behavior: smooth; }
+
+        .main-wrapper { max-width: 480px; margin: 0 auto; background-color: var(--fondo); box-shadow: 0 0 30px rgba(0,0,0,0.1); }
+
+        /* ESTILO PORTADA SIMPLE (SIN PARALLAX) */
+        .portada { height: 80vh; background-position: center; background-size: cover; position: relative; display: flex; align-items: center; justify-content: center; }
+        .portada::after { content: ""; position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.3); } /* Capa suave */
+
+        h1.nombre { font-family: 'Cormorant Garamond', serif; font-size: 3.5rem; color: white; margin: 0; font-weight: 300; position: relative; z-index: 2; text-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        .bautizo-txt { font-size: 0.8rem; letter-spacing: 5px; color: white; position: relative; z-index: 2; font-weight: bold; margin-bottom: 10px; }
+
+        section { padding: 50px 20px; }
+        
+        h2.seccion { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; color: var(--texto); margin: 0 0 20px; font-weight: 600; }
+        
+        .honor-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 30px; }
+        .honor-box strong { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; display: block; color: var(--oro); margin-top: 5px; }
+        .honor-box span { font-size: 0.65rem; color: #888; text-transform: uppercase; letter-spacing: 2px; font-weight: bold; }
+
+        .details-box { background: #fdfaf8; padding: 30px 20px; border-radius: 10px; border: 1px solid #eee; margin: 20px 0; }
+        
+        /* BOTONES SENCILLOS Y ELEGANTES */
+        .btn-action { display: inline-block; padding: 12px 25px; border: 1px solid var(--oro); color: var(--oro); text-decoration: none; font-weight: bold; font-size: 0.7rem; letter-spacing: 2px; border-radius: 25px; text-transform: uppercase; transition: 0.3s; margin-top: 10px; }
+        .btn-action:hover { background-color: var(--oro); color: white; }
+        
+        .btn-confirm { display: block; background: var(--oro); color: white; width: 80%; margin: 30px auto; padding: 18px; text-decoration: none; border-radius: 30px; font-weight: bold; letter-spacing: 2px; font-size: 0.8rem; box-shadow: 0 4px 10px rgba(212,180,131,0.3); }
+
+        /* REPRODUCTOR MÚSICA SIMPLE */
+        #music-btn { position: fixed; bottom: 15px; right: 15px; z-index: 1000; width: 40px; height: 40px; background: rgba(212, 180, 131, 0.7); border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; border: 1px solid white; }
+        
+        /* Imagen en secciones (No Parallax) */
+        .section-img { width: 100%; height: 250px; background-position: center; background-size: cover; margin: 20px 0; border-radius: 8px; }
+
+    </style>
+</head>
+<body>
+
+    <div id="music-btn" onclick="controlMusica()">
+        <svg id="play-svg" width="18" fill="white" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        <svg id="pause-svg" width="18" fill="white" viewBox="0 0 24 24" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+    </div>
+    <audio id="track" loop><source id="audio-src" src="" type="audio/mpeg"></audio>
+
+    <div class="main-wrapper">
+        
+        <div id="img-1" class="portada">
+            <div style="z-index: 2;">
+                <p class="bautizo-txt">BAUTIZO DE</p>
+                <h1 id="baby-name" class="nombre"></h1>
+            </div>
+        </div>
+
+        <section>
+            <span style="font-size: 2rem; color: var(--oro); display: block; margin-bottom: 15px;">†</span>
+            <p id="frase-intro" style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.4rem; color: #666; max-width: 85%; margin: 0 auto; line-height: 1.3;"></p>
+            <div style="margin-top: 40px; border-top: 1px solid #eee; padding-top: 30px;">
+                <p id="fecha-txt" style="font-weight: bold; font-size: 1.1rem; margin: 0;"></p>
+                <p id="hora-txt" style="color: var(--oro); font-size: 1.5rem; font-family: 'Cormorant Garamond', serif; margin: 5px 0; font-weight: bold;"></p>
+            </div>
+        </section>
+
+        <div style="padding: 0 20px;"><div id="img-2" class="section-img"></div></div>
+
+        <section style="background-color: #fdfaf8;">
+            <h2 class="seccion">Nuestra Familia</h2>
+            <p id="txt-bienvenida" style="font-size: 0.9rem; color: #666; line-height: 1.6;"></p>
+            
+            <div class="honor-grid">
+                <div class="honor-box"><span>PAPÁS</span><strong id="names-parents"></strong></div>
+                <div class="honor-box"><span>PADRINOS</span><strong id="names-godparents"></strong></div>
+            </div>
+        </section>
+
+        <div style="padding: 0 20px;"><div id="img-3" class="section-img"></div></div>
+
+        <section>
+            <h2 class="seccion">Ubicaciones</h2>
+            
+            <div class="details-box">
+                <p style="font-size: 0.7rem; letter-spacing: 2px; color: var(--oro); font-weight: bold;">CEREMONIA RELIGIOSA</p>
+                <p id="church-name" style="font-weight: bold; margin: 10px 0 5px;"></p>
+                <p id="church-dir" style="font-size: 0.8rem; color: #777; margin: 0 0 15px;"></p>
+                <a id="btn-church-map" href="#" target="_blank" class="btn-action">VER MAPA</a>
+            </div>
+
+            <div class="details-box">
+                <p style="font-size: 0.7rem; letter-spacing: 2px; color: var(--oro); font-weight: bold;">RECEPCIÓN</p>
+                <p id="salon-name" style="font-weight: bold; margin: 10px 0 5px;"></p>
+                <p id="salon-dir" style="font-size: 0.8rem; color: #777; margin: 0 0 15px;"></p>
+                <a id="btn-salon-map" href="#" target="_blank" class="btn-action">VER MAPA</a>
+            </div>
+        </section>
+
+        <div style="padding: 0 20px;"><div id="img-4" class="section-img"></div></div>
+
+        <section>
+            <h2 class="seccion">Confirmación</h2>
+            <p style="font-size: 0.9rem; color: #666;">Agradecemos de corazón su compañía en este día tan importante.</p>
+            <a id="btn-confirmar" href="#" target="_blank" class="btn-confirm">📲 CONFIRMAR POR WHATSAPP</a>
+            
+            <p style="margin-top: 50px; font-family: 'Cormorant Garamond'; font-size: 2.2rem; color: var(--oro);">Sofía Valentina</p>
+        </section>
+
+    </div>
+
+    <script>
+        // Cargar Colores dinámicamente
+        const r = document.documentElement.style;
+        r.setProperty('--oro', CONFIG.color_oro);
+        r.setProperty('--fondo', CONFIG.color_fondo);
+        r.setProperty('--texto', CONFIG.color_texto);
+
+        // Cargar Datos
+        document.getElementById('baby-name').innerText = CONFIG.nombre_bebe;
+        document.getElementById('frase-intro').innerText = CONFIG.frase_intro;
+        document.getElementById('fecha-txt').innerText = CONFIG.fecha_evento;
+        document.getElementById('hora-txt').innerText = CONFIG.hora_evento;
+        document.getElementById('txt-bienvenida').innerText = CONFIG.texto_bienvenida;
+        document.getElementById('names-parents').innerText = CONFIG.papas;
+        document.getElementById('names-godparents').innerText = CONFIG.padrinos;
+        document.getElementById('church-name').innerText = CONFIG.iglesia_nombre;
+        document.getElementById('church-dir').innerText = CONFIG.iglesia_direccion;
+        document.getElementById('btn-church-map').href = CONFIG.mapa_iglesia;
+        document.getElementById('salon-name').innerText = CONFIG.salon_nombre;
+        document.getElementById('salon-dir').innerText = CONFIG.salon_direccion;
+        document.getElementById('btn-salon-map').href = CONFIG.mapa_salon;
+        document.getElementById('btn-confirmar').href = CONFIG.whatsapp_confirmar;
+        document.getElementById('audio-src').src = CONFIG.link_musica;
+        document.getElementById('track').load();
+
+        // Cargar Fotos
+        document.getElementById('img-1').style.backgroundImage = `url('${CONFIG.foto_1_portada}')`;
+        document.getElementById('img-2').style.backgroundImage = `url('${CONFIG.foto_2_familia}')`;
+        document.getElementById('img-3').style.backgroundImage = `url('${CONFIG.foto_3_iglesia}')`;
+        document.getElementById('img-4').style.backgroundImage = `url('${CONFIG.foto_4_final}')`;
+
+        // Lógica de Música Sencilla
+        const t = document.getElementById('track');
+        function controlMusica() {
+            if (t.paused) { t.play(); document.getElementById('play-svg').style.display='none'; document.getElementById('pause-svg').style.display='block'; }
+            else { t.pause(); document.getElementById('play-svg').style.display='block'; document.getElementById('pause-svg').style.display='none'; }
+        }
+        document.addEventListener('click', () => { if(t.paused) controlMusica(); }, {once: true});
+    </script>
+</body>
+</html>
